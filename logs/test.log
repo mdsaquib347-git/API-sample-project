@@ -1,0 +1,16 @@
+21:07:15.422 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - BASE URI http://64.227.160.186:8080
+21:07:15.425 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - Request Header http://64.227.160.186:8080
+21:07:15.425 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - BASE URI http://64.227.160.186:8080
+21:07:15.425 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - BASE URI http://64.227.160.186:8080
+21:07:16.418 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - BASE URI 200
+21:07:16.419 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - Request Header application/json
+21:07:16.448 [main] INFO  com.apiyouautomation.api.filters.LoggingFilters - BASE URI {
+    "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaXNoYTEyMzQ1NiIsImlhdCI6MTc0MDc1NzAzNiwiZXhwIjoxNzQwNzYwNjM2fQ.X_MuQEOejAU7X0qTjdFV02OV6AXrElYKaQGu-RwFQWE",
+    "type": "Bearer",
+    "id": 8,
+    "username": "disha123456",
+    "email": "jack@gamil.com",
+    "roles": [
+        "ROLE_USER"
+    ]
+}
